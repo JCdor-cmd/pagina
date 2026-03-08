@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Alexia 💜</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <canvas id="particles"></canvas>
+
+  <!-- Luz ambiental dinámica -->
+  <div class="ambient-glow" id="ambientGlow"></div>
+
+  <div class="scene">
+    <div class="cube-wrapper" id="cubeWrapper">
+      <div class="cube" id="cube">
+
+        <!-- CARA 1 — Portada -->
+        <div class="face face-front">
+          <div class="corner-tr"></div><div class="corner-bl"></div>
+          <div class="face-inner">
+            <div class="tag">✦ para mi querida ✦</div>
+            <div class="avatar-ring">
+              <div class="avatar">A</div>
+              <div class="avatar-orbit"></div>
+            </div>
+            <h1>Alexia Milagros<br><em>Figueroa Huaman</em></h1>
+            <div class="heart-divider">
+              <span class="line"></span>
+              <span class="heart-icon">❤️</span>
+              <span class="line"></span>
+            </div>
+            <p class="subtitle">Con todo mi amor</p>
+          </div>
+        </div>
+
+        <!-- CARA 2 — Mensaje -->
+        <div class="face face-right">
+          <div class="corner-tr"></div><div class="corner-bl"></div>
+          <div class="face-inner">
+            <div class="tag">✦ para ti ✦</div>
+            <div class="divider"></div>
+            <p class="bio">
+              A veces las palabras se quedan cortas para expresar lo que siento,
+              pero quiero que sepas que tu presencia en mi vida es un regalo.
+              Gracias por tu cariño, tu paciencia y tu forma tan especial de
+              iluminar mis días. Eres alguien verdaderamente única, y tenerte
+              cerca es una de las cosas más bonitas que me ha pasado.
+            </p>
+            <div class="divider"></div>
+            <div class="signature">— Con amor ❤️</div>
+          </div>
+        </div>
+
+        <!-- CARA 3 — Foto 1 -->
+        <div class="face face-back">
+          <div class="corner-tr"></div><div class="corner-bl"></div>
+          <div class="img-placeholder">
+            <div class="img-frame">
+              <img src="imagen1.jpg" alt="Foto 1">
+              <div class="img-shine"></div>
+            </div>
+            <p class="foto-descripcion">Entre millones de personas, la vida decidió cruzar nuestros caminos… y desde entonces, cada momento contigo se siente como el lugar correcto donde estar. ❤️</p>
+          </div>
+        </div>
+
+        <!-- CARA 4 — Foto 2 -->
+        <div class="face face-left">
+          <div class="corner-tr"></div><div class="corner-bl"></div>
+          <div class="img-placeholder">
+            <div class="img-frame">
+              <img src="imagen2.jpg" alt="Foto 2">
+              <div class="img-shine"></div>
+            </div>
+            <p class="foto-descripcion">Si alguien me preguntara qué es lo más bonito que he visto, probablemente no sabría explicarlo… solo mostraría esta foto. 🌹</p>
+          </div>
+        </div>
+
+        <!-- CARA 5 — Foto 3 -->
+        <div class="face face-top">
+          <div class="corner-tr"></div><div class="corner-bl"></div>
+          <div class="img-placeholder">
+            <div class="img-frame">
+              <img src="imagen3.jpg" alt="Foto 3">
+              <div class="img-shine"></div>
+            </div>
+            <p class="foto-descripcion">Contigo entendí que la felicidad no siempre son grandes momentos… a veces es simplemente estar juntos, reír, mirarnos y saber que todo está bien. 💞</p>
+          </div>
+        </div>
+
+        <!-- CARA 6 — Foto 4 -->
+        <div class="face face-bottom">
+          <div class="corner-tr"></div><div class="corner-bl"></div>
+          <div class="img-placeholder">
+            <div class="img-frame">
+              <img src="imagen4.jpg" alt="Foto 4">
+              <div class="img-shine"></div>
+            </div>
+            <p class="foto-descripcion">No sé si el mundo sabe lo increíble que eres, pero yo sí lo sé… y cada día me siento afortunado de poder admirar a la persona tan hermosa que eres, por dentro y por fuera. ✨</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Controles mejorados -->
+  <div class="controls">
+    <button class="ctrl-btn" id="prevBtn" aria-label="Anterior">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="face-counter-wrap">
+      <span class="face-counter" id="faceCounter">1 / 6</span>
+      <div class="progress-dots" id="progressDots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+    <button class="ctrl-btn" id="nextBtn" aria-label="Siguiente">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+
+  <!-- Hint de swipe en móvil -->
+  <div class="swipe-hint" id="swipeHint">← desliza →</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
